@@ -48,9 +48,10 @@ Cinema and film is an art that uses recording methods, lightning, sound, and spe
   
 ## Part B: possible future technology
 * Holographic Film Editor
-  * A combination of hardware and software that comes together to form a film editor
+  * A combination of hardware and software that comes together to form a film editor, making animations and CGI easier
   * How It Works
     1. Import a video or scene
-    2. Projects the scene into a 3 dimensional space with the
-  * Tony Stark Creates a New Element Hologram Scene - Iron Man 2
-  * ![Tony Stark Creates a New Element Hologram Scene - Iron Man 2](https://s6.ezgif.com/tmp/ezgif-659e0a1798b2ec9f.webp) 
+    2. Projects the scene into a 3 dimensional space
+    3. Users can create and manipulate elements in the 3D space and can animate objects with physics simulators
+  * Tony Stark Creates a New Element Hologram Scene - _Iron Man 2_
+    * ![Tony Stark Creates a New Element Hologram Scene - Iron Man 2](https://s6.ezgif.com/tmp/ezgif-659e0a1798b2ec9f.webp) 
