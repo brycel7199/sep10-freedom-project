@@ -52,4 +52,5 @@ Cinema and film is an art that uses recording methods, lightning, sound, and spe
   * How It Works
     1. Import a video or scene
     2. Projects the scene into a 3 dimensional space with the
-  * ![Tony Stark Creates a New Element Hologram Scene - Iron Man 2](https://media.tenor.com/-9UUdvIRTE4AAAA1/tony-stark-meme.webp) 
+  * Tony Stark Creates a New Element Hologram Scene - Iron Man 2
+    * ![Tony Stark Creates a New Element Hologram Scene - Iron Man 2](https://media.tenor.com/-9UUdvIRTE4AAAA1/tony-stark-meme.webp) 
