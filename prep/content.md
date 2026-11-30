@@ -54,6 +54,6 @@ Cinema and film is an art that uses recording methods, lightning, sound, and spe
     2. Projects the scene into a 3 dimensional space
     3. Users can create and manipulate elements in the 3D space and can animate objects with physics simulators
     4. Compresses the file back into a 2 dimensional space
-  * Tony Stark Using an interactive hologram - scene from _Iron Man 2_
+  * Inspiration taken from _Iron Man 2_ --Tony Stark Using an interactive hologram
     * ![Tony Stark Creates a New Element Hologram Scene - Iron Man 2](https://media.tenor.com/-9UUdvIRTE4AAAA1/tony-stark-meme.webp) 
-* Holographic Film/Movies (Self-Explanatory)
+* Holographic Film/Movies (Self-Explanatory) (Credit to Elaine Chen with idea)
