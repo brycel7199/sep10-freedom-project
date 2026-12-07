@@ -58,7 +58,7 @@ Cinema and film is an art that uses recording methods, lightning, sound, and spe
     * ![Tony Stark Creates a New Element Hologram Scene - Iron Man 2](https://media.tenor.com/-9UUdvIRTE4AAAA1/tony-stark-meme.webp) 
 * Holographic Film/Movies (Credit to Elaine Chen with idea)
     * Projects a video or film into a 3 dimensional space. can be placed on flat surfaces
-* Personal Nano Tech Suits
+* Personal Nano Tech Suits (for Actors/Actresses)
     *  Actors/actresses can buy a single one and it can be redesigned each time they need a new costume/outfit for each project
     *  Increases efficiency by reducing time it takes to get dressed
     *  Reduces cost in the long term
