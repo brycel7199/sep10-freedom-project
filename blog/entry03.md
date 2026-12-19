@@ -7,6 +7,7 @@ To brainstorm my ideas for future film related technologies, I thought up of thi
 <div>
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPfy2WZtGCU2XunScRF-A9bP0utfMyQ4Saq7a6SLfE0g&s=10">
 </div>
+
 [Previous](entry02.md) | [Next](entry04.md)
 
 [Home](../README.md)
