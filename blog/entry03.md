@@ -9,7 +9,7 @@ To brainstorm my ideas for future film related technologies, I thought up of thi
 </div>
 
 ## Engineering Design Process
-
+Now I have finished choosing a topic (Step 1), gathered all my software (Step 2) and hardware technologies information (Step 3), sorting it (Step 4), and coming up with possible technologies for the future (Step 5). First we chose a topic that we were passionate about and researched technologies used in this industry. Then we took that information and sorted it so we could insert it into our website later. For example, I chose the industry of film making and researched technologies such as 3d printers, CGI, and robotic cameras. Finally, we came up with possible technologies that could be used in our field that could be invented in the future.
 
 [Previous](entry02.md) | [Next](entry04.md)
 
